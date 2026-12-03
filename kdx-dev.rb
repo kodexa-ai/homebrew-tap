@@ -5,21 +5,21 @@
 class KdxDev < Formula
   desc "Kodexa CLI (Dev) - Development build of the Kodexa platform CLI"
   homepage "https://www.kodexa.com"
-  version "2027.2.0-dev-src-cb07e79439b1"
+  version "2027.2.0-dev-src-d7302fbdf913"
   license "Proprietary"
 
   on_macos do
     on_intel do
-      url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-cb07e79439b1/kdx-dev_2027.2.0-dev-src-cb07e79439b1_darwin_x86_64.tar.gz"
-      sha256 "fe9c249b52391cd8dc0878aa388de27925a7f567c7949b812224345a8c04bee0"
+      url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-d7302fbdf913/kdx-dev_2027.2.0-dev-src-d7302fbdf913_darwin_x86_64.tar.gz"
+      sha256 "60c1aabd186c559924d87309683999e1009cd2d973ca44851d551eeae52b5643"
 
       def install
         bin.install "kdx-dev"
       end
     end
     on_arm do
-      url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-cb07e79439b1/kdx-dev_2027.2.0-dev-src-cb07e79439b1_darwin_arm64.tar.gz"
-      sha256 "384f7728ca41b750e2c4f483d37b680d7f13340875c2ab0753a3f0a18907afa9"
+      url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-d7302fbdf913/kdx-dev_2027.2.0-dev-src-d7302fbdf913_darwin_arm64.tar.gz"
+      sha256 "62428362949794f46297fc1aee2e6bd6f58793c67b1e4fd9e2ea6e74e239525b"
 
       def install
         bin.install "kdx-dev"
@@ -30,8 +30,8 @@ class KdxDev < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-cb07e79439b1/kdx-dev_2027.2.0-dev-src-cb07e79439b1_linux_x86_64.tar.gz"
-        sha256 "1de85f41d90eb7404f1101c2dc62ceecc86cc295405726e9202f9529e18d5adc"
+        url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-d7302fbdf913/kdx-dev_2027.2.0-dev-src-d7302fbdf913_linux_x86_64.tar.gz"
+        sha256 "dbeb89c5c4df6a73f307af75119b97f7b489ddc94e4bcccc2636a717c7618e43"
 
         def install
           bin.install "kdx-dev"
@@ -40,8 +40,8 @@ class KdxDev < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-cb07e79439b1/kdx-dev_2027.2.0-dev-src-cb07e79439b1_linux_arm64.tar.gz"
-        sha256 "4986217e7cefe2b1c5c0cf6bcdb7687f7dbb479b6865f144324af293897868f8"
+        url "https://github.com/kodexa-ai/kdx-cli-releases/releases/download/v2027.2.0-dev-src-d7302fbdf913/kdx-dev_2027.2.0-dev-src-d7302fbdf913_linux_arm64.tar.gz"
+        sha256 "3bb248fa32cabcffdf71c89b66ad0b8d4785a2bf4e8a95c83e75bba2025cf5c7"
 
         def install
           bin.install "kdx-dev"
